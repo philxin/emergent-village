@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: emergent-village-backend
+  datasource:
+    url: jdbc:h2:mem:emergent_village;DB_CLOSE_DELAY=-1
+    username: sa
+    password: 
+    driver-class-name: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  data:
+    redis:
+      host: localhost
+      port: 6382
+
+llm:
+  openai:
+    api-key: sk-or-v1-xxx
+    base-url: https://openrouter.ai/api/v1
+    model: deepseek/deepseek-v3.2
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.emergentvillage: DEBUG
